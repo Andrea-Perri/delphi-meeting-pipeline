@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+# recordings, transcripts and panel answers never go in the repository
+delphi_output/
+output/
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.xlsx
+examples/output/

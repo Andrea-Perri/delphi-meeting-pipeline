@@ -1,0 +1,100 @@
+{
+ "source": "meeting_example",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 10.75,
+   "text": "Buongiorno a tutti, grazie per essere collegati. Oggi discutiamo i risultati del primo round."
+  },
+  {
+   "start": 12.0,
+   "end": 21.5,
+   "text": "Vi ricordo che la soglia di consenso è il settantacinque per cento di accordo."
+  },
+  {
+   "start": 75.0,
+   "end": 88.25,
+   "text": "Partiamo da A1, il piano d'azione scritto consegnato alla scuola: accordo molto alto, direi che non c'è molto da discutere."
+  },
+  {
+   "start": 88.0,
+   "end": 97.66666666666667,
+   "text": "Sono d'accordo, il piano scritto è ormai uno standard e le famiglie lo chiedono."
+  },
+  {
+   "start": 150.0,
+   "end": 157.33333333333334,
+   "text": "Passiamo ad A2. Qui l'accordo è basso, solo la metà."
+  },
+  {
+   "start": 160.0,
+   "end": 174.0,
+   "text": "Il problema secondo me è la frase a ogni visita di controllo. Nei bambini stabili vediamo il paziente anche tre o quattro volte l'anno, aggiornare il piano ogni volta non è realistico."
+  },
+  {
+   "start": 178.0,
+   "end": 191.83333333333334,
+   "text": "Concordo. Proporrei di aggiornarlo almeno una volta l'anno, a inizio anno scolastico, e comunque ogni volta che cambia la terapia."
+  },
+  {
+   "start": 195.0,
+   "end": 204.16666666666666,
+   "text": "Sì, il punto chiave è il cambio di terapia o di step, non la visita in sé."
+  },
+  {
+   "start": 210.0,
+   "end": 220.25,
+   "text": "Aggiungerei anche dopo una riacutizzazione grave, perché lì spesso il piano va rivisto."
+  },
+  {
+   "start": 290.0,
+   "end": 299.0,
+   "text": "Andiamo ad A3, la formazione del personale scolastico sul distanziatore."
+  },
+  {
+   "start": 300.0,
+   "end": 313.4166666666667,
+   "text": "Accordo buono. Qualcuno ha scritto nei commenti che bisogna specificare chi organizza la formazione, ma il senso è condiviso."
+  },
+  {
+   "start": 380.0,
+   "end": 390.25,
+   "text": "Passiamo al quarto statement, B1, il broncodilatatore di emergenza tenuto dalla scuola."
+  },
+  {
+   "start": 392.0,
+   "end": 403.25,
+   "text": "Qui il dubbio è giuridico: chi è responsabile se il farmaco viene dato a un bambino senza diagnosi?"
+  },
+  {
+   "start": 405.0,
+   "end": 414.9166666666667,
+   "text": "E poi la conservazione e la scadenza. Chi controlla che il farmaco non sia scaduto?"
+  },
+  {
+   "start": 420.0,
+   "end": 434.0,
+   "text": "Io lo voterei se si dicesse dove la normativa regionale lo consente e con un protocollo condiviso con il pediatra o con l'azienda sanitaria."
+  },
+  {
+   "start": 436.0,
+   "end": 444.5833333333333,
+   "text": "Esatto, senza un protocollo scritto la scuola non lo accetterà mai."
+  },
+  {
+   "start": 500.0,
+   "end": 508.5833333333333,
+   "text": "B2, l'attività fisica: accordo alto, nessuna obiezione particolare."
+  },
+  {
+   "start": 520.0,
+   "end": 529.8333333333334,
+   "text": "Solo una nota, magari citare il riscaldamento prima dello sforzo, ma va bene così."
+  },
+  {
+   "start": 600.0,
+   "end": 610.0,
+   "text": "Ultimo, B3, la copia al pediatra di famiglia: ottanta per cento, consenso raggiunto."
+  }
+ ]
+}
